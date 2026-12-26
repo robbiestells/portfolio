@@ -13,6 +13,7 @@ A single-page portfolio for the apps and tools I've been building. Every project
 | 05 | compareme | In beta | https://robbiestells.github.io/compareme/ |
 | 06 | Spending Tracker | In beta | https://robbiestells.github.io/budgetrunway/ |
 | 07 | Noche Azul (Latin-jazz rhythm game) | In beta | https://robbiestells.github.io/jazzgame/ |
+| 08 | Lofi Practice Room | In beta | https://robbiestells.github.io/Musiccurriculum/ |
 
 ## Editing
 

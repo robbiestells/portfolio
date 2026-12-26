@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>robbiestells</title>
-<meta name="description" content="Apps and tools built by robbiestells: Are We Doomed, Blunder Lab, Dividend Kingdom, Mise en Place, compareme, Spending Tracker and Noche Azul.">
+<meta name="description" content="Apps and tools built by robbiestells: Are We Doomed, Blunder Lab, Dividend Kingdom, Mise en Place, compareme, Spending Tracker, Noche Azul and Lofi Practice Room.">
 <meta property="og:title" content="robbiestells">
 <meta property="og:description" content="Chess trainers, money tools, recipe engines, a Latin-jazz rhythm game and more. Every tile is a tiny working preview.">
 <meta name="theme-color" content="#ECE9E2">
@@ -231,6 +231,31 @@ h1{margin:0;font-size:clamp(48px,8.4vw,132px);line-height:.95;letter-spacing:-.0
 .pv-grid.g-na .pv-info h2{font:800 clamp(46px,5vw,70px)/.92 'Shippori Mincho B1',Georgia,serif;text-transform:uppercase;letter-spacing:.04em}
 .pv-grid.g-na .pv-info h2 span{color:#2F4BFF}
 .pv-grid.g-na{--fa:#ffb84d;--fi:#2a1604}
+
+/* ---------- Lofi Practice Room ---------- */
+.lf-tile{background:#1B1834;color:#F3EADB;flex-direction:row;flex-wrap:wrap;gap:28px;align-items:stretch}
+.lf-tile h2,.pv-grid.g-lf .pv-info h2{font:800 clamp(40px,4.6vw,70px)/.92 'Bricolage Grotesque',sans-serif;letter-spacing:-.04em}
+.lf-tile h2 span{color:#F4B860}
+.lf-tile p{color:#B5ABCB}
+.lf-tile .peek{background:#F4B860;color:#1B1834}
+.lf-stage{flex:1.6 1 460px;min-width:0;min-height:220px;border-radius:18px;background:#241F45;padding:22px;display:flex;flex-direction:column;justify-content:center;gap:10px}
+.lf-row{display:grid;grid-template-columns:48px repeat(16,minmax(0,1fr));gap:4px;align-items:center}
+.lf-row b{font:500 10px/1 'DM Mono',monospace;letter-spacing:.1em;color:#B5ABCB}
+.lf-row i{height:30px;border-radius:5px;background:#2E2856}
+.lf-row i.on{background:var(--c);animation:lfHit 3.2s linear infinite;animation-delay:calc(var(--n)*.2s)}
+@keyframes lfHit{0%{filter:brightness(1.7);transform:scale(1.18)}8%,100%{filter:none;transform:none}}
+.lf-weeks{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:5px;margin-top:8px}
+.lf-weeks i{height:10px;border-radius:3px;background:#2E2856}
+.lf-weeks i.on{background:#9CC5A1}
+.th-lf{--pc:#1B1834;--pi:#F3EADB}
+.th-lf .lf-card{background:#241F45;border-radius:12px;padding:14px 16px;font-size:15px}
+.th-lf .lf-h{font:800 30px/1.05 'Bricolage Grotesque',sans-serif;letter-spacing:-.03em}
+.th-lf .lf-eye{font:500 11px/1.3 'DM Mono',monospace;letter-spacing:.18em;text-transform:uppercase;color:#F4B860}
+.lf-keys{display:flex;gap:3px;height:120px}
+.lf-keys i{flex:1;background:#F3EADB;border-radius:0 0 6px 6px}
+.lf-keys i.on{background:#F4B860}
+.pv-grid.g-lf{--fa:#F4B860;--fi:#1B1834}
+.pv-grid.g-lf .go{background:#1B1834;color:#F4B860}
 
 /* small refreshes for other previews */
 .dq-mound{position:absolute;left:50%;bottom:0;width:86%;height:0;margin-left:-43%;border-radius:50% 50% 0 0/100% 100% 0 0;
@@ -612,6 +637,8 @@ dialog.pv::backdrop{background:transparent}
   .pv-close{position:fixed;top:12px;right:12px}
 }
 @media (max-width:860px){
+  .lf-stage{flex-basis:100%;padding:14px}
+  .lf-row{grid-template-columns:36px repeat(16,minmax(0,1fr));gap:2px}
   .bento{grid-template-columns:minmax(0,1fr);grid-auto-rows:auto}
   .s42,.s22,.s32,.s31,.s61{grid-column:auto;grid-row:auto;min-height:380px}
   .hidesm{display:none !important}
@@ -842,6 +869,24 @@ dialog.pv::backdrop{background:transparent}
       <div class="na-pads"><span class="na-pad" style="--pc:#e05a6a;animation-delay:0.844s">D<small>red</small></span><span class="na-pad" style="--pc:#f0a63a;animation-delay:1.219s">F<small>amber</small></span><span class="na-pad" style="--pc:#3fc1a5;animation-delay:0.094s">J<small>teal</small></span><span class="na-pad" style="--pc:#9b7cf0;animation-delay:0.469s">K<small>violet</small></span></div>
     </div>
     <span class="peek mono">Preview <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#C8F23C"/><path d="M12 7v10M7 12h10" stroke="#111" stroke-width="2"/></svg></span>
+    <span class="shine"></span>
+  </a>
+  <!-- 08 Lofi Practice Room -->
+  <a href="https://robbiestells.github.io/Musiccurriculum/" data-preview="lofi-practice-room" class="tile s61 reveal lf-tile">
+    <div style="flex:1 1 260px;display:flex;flex-direction:column;justify-content:space-between;min-width:0">
+      <div>
+        <div class="tag mono"><span class="dot beta pulse"></span>08 · MUSIC LEARNING · IN BETA</div>
+        <h2>Lofi Practice <span>Room</span></h2>
+        <p style="max-width:380px">A 12-week course for making lofi and video game music in Ableton Live.</p>
+      </div>
+    </div>
+    <div class="lf-stage" aria-hidden="true">
+      <div class="lf-row" style="--c:#9CC5A1"><b>HAT</b><i class="on" style="--n:0"></i><i></i><i class="on" style="--n:2"></i><i></i><i class="on" style="--n:4"></i><i></i><i class="on" style="--n:6"></i><i></i><i class="on" style="--n:8"></i><i></i><i class="on" style="--n:10"></i><i></i><i class="on" style="--n:12"></i><i></i><i class="on" style="--n:14"></i><i></i></div>
+      <div class="lf-row" style="--c:#E7899F"><b>SNARE</b><i></i><i></i><i></i><i></i><i class="on" style="--n:4"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="on" style="--n:12"></i><i></i><i></i><i></i></div>
+      <div class="lf-row" style="--c:#F4B860"><b>KICK</b><i class="on" style="--n:0"></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="on" style="--n:7"></i><i class="on" style="--n:8"></i><i></i><i class="on" style="--n:10"></i><i></i><i></i><i></i><i></i><i></i></div>
+      <div class="lf-weeks"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    </div>
+    <span class="peek mono">Preview <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#0A0D10"/><path d="M12 7v10M7 12h10" stroke="#E8F23A" stroke-width="2"/></svg></span>
     <span class="shine"></span>
   </a>
 </section>
@@ -1857,6 +1902,68 @@ dialog.pv::backdrop{background:transparent}
 </div>
 </template>
 
+
+<!-- ---------- Lofi Practice Room ---------- -->
+<template id="pv-lofi-practice-room">
+<div class="pv-grid g-lf" style="--pc:#1B1834;--pi:#F3EADB">
+  <div class="pv-demo th-lf">
+    <div class="pv-top"><span>Lofi Practice Room · demo</span>
+      <button class="pv-play" type="button" aria-label="Pause demo"><svg class="i-pause" width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><rect x="2" y="1" width="3.5" height="12" rx="1" fill="currentColor"/><rect x="8.5" y="1" width="3.5" height="12" rx="1" fill="currentColor"/></svg><svg class="i-play" width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 1.5l9 5.5-9 5.5z" fill="currentColor"/></svg></button>
+    </div>
+    <div class="stage" style="position:relative">
+      <div class="scene" data-cap="Each week has lessons to tick off and an assignment to submit.">
+        <div class="lf-eye">This week</div>
+        <div class="lf-h">12 weeks, one step at a time</div>
+        <div class="lf-card a-up" style="--d:0.15s">☑ Step-by-step lessons</div>
+        <div class="lf-card a-up" style="--d:0.35s">☑ Weekly assignment</div>
+        <div class="lf-card a-up" style="--d:0.55s">☐ Your notes</div>
+
+      </div>
+      <div class="scene" data-cap="Program a beat in the drum sequencer and export it as MIDI.">
+        <div class="lf-eye">Drum sequencer</div>
+        <div class="lf-row" style="--c:#9CC5A1"><b>HAT</b><i class="on" style="--n:0"></i><i></i><i class="on" style="--n:2"></i><i></i><i class="on" style="--n:4"></i><i></i><i class="on" style="--n:6"></i><i></i><i class="on" style="--n:8"></i><i></i><i class="on" style="--n:10"></i><i></i><i class="on" style="--n:12"></i><i></i><i class="on" style="--n:14"></i><i></i></div>
+        <div class="lf-row" style="--c:#E7899F"><b>SNARE</b><i></i><i></i><i></i><i></i><i class="on" style="--n:4"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="on" style="--n:12"></i><i></i><i></i><i></i></div>
+        <div class="lf-row" style="--c:#F4B860"><b>KICK</b><i class="on" style="--n:0"></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="on" style="--n:7"></i><i class="on" style="--n:8"></i><i></i><i class="on" style="--n:10"></i><i></i><i></i><i></i><i></i><i></i></div>
+        <div class="lf-card a-up" style="--d:.4s">Swing slider · .mid export</div>
+      </div>
+      <div class="scene" data-cap="The on-screen keyboard shows scales and chords, with or without a Launchkey.">
+        <div class="lf-eye">Keyboard</div>
+        <div class="lf-h">Chords you can see</div>
+        <div class="lf-keys a-up" style="--d:.2s"><i></i><i></i><i></i><i></i><i></i><i class="on"></i><i></i><i class="on"></i><i></i><i class="on"></i><i></i><i></i><i></i><i></i></div>
+      </div>
+      <div class="scene" data-cap="Game audio covers loops, adaptive stems and Unity import settings.">
+        <div class="lf-eye">Game audio</div>
+        <div class="lf-h">From Live to Unity</div>
+        <div class="lf-card a-up" style="--d:0.15s">Calm stem</div>
+        <div class="lf-card a-up" style="--d:0.35s">Active stem</div>
+        <div class="lf-card a-up" style="--d:0.55s">Intense stem</div>
+
+      </div>
+    </div>
+    <div class="cap" aria-live="polite"><span class="cap-n mono"></span><span class="cap-t"></span></div>
+    <div class="segs"></div>
+  </div>
+  <div class="pv-info">
+    <div class="tag mono"><span class="dot beta pulse"></span>In beta · Music learning</div>
+    <h2 id="pv-title">Lofi Practice Room</h2>
+    <p class="lede">A 12-week course tracker for composing lofi and video game music in Ableton Live 12, with lessons, practice tools and assignments you can do in the browser.</p>
+    <h3 class="mono">What it does</h3>
+    <ol class="feats">
+      <li><span><b>Guided course</b>Twelve weeks in three phases, each task with a how-to.</span></li>
+      <li><span><b>In-browser assignments</b>Keyboard recorder, drum sequencer, loop test and stem mixer.</span></li>
+      <li><span><b>Practice tools</b>A warm-up timer, practice log, weekly goal and heat map.</span></li>
+      <li><span><b>Lofi lab and game audio</b>Chord progressions, song recipes, a loop calculator and Unity notes.</span></li>
+      <li><span><b>Your progress stays put</b>Saved in your browser, with backup and restore.</span></li>
+    </ol>
+    <h3 class="mono">Built with</h3>
+    <div class="stack"><span>HTML + JavaScript</span><span>Web MIDI</span><span>GitHub Pages</span></div>
+    <div class="pv-cta">
+      <a class="go" href="https://robbiestells.github.io/Musiccurriculum/">Open the beta ↗</a>
+    </div>
+    <p class="beta-note">It's in beta, so expect a few rough edges while it's being built out.</p>
+  </div>
+</div>
+</template>
 
 <script>
 (() => {
